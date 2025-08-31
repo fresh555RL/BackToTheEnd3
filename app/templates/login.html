@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Loginization{% endblock %}
+{% block content %}
+<form method="post">
+    {% load crispy_forms_tags %}
+
+    {% csrf_token %}
+    {{form}}
+    <p>Don`t  have an account? Create one <a href="/registration">Here</a>!</p>
+    <button type="submit" class="btn btn-success">Submit</button>
+</form>
+
+
+{% endblock %}

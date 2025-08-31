@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Titulirovanno!{% endblock %}
+
+{% block content %}
+<ul>
+    {% for item in items %}
+    <li>
+        {{ item.title}}: {% if item.completed %} Completed {% else %} Not yet {% endif %}
+
+    </li>
+    {% endfor %}
+
+
+</ul>
+
+{% endblock %}
